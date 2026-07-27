@@ -65,7 +65,7 @@ Connect clients to the WebSocket URL exposed by the `endpoint` output.
 
 | Name | Version |
 |------|---------|
-| <a name="provider_aws"></a> [aws](#provider\_aws) | 6.56.0 |
+| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 5.0 |
 
 ### Modules
 
