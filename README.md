@@ -24,7 +24,7 @@ Terraform molecule that provisions an AWS API Gateway v2 **WebSocket** API — t
 
 ```hcl
 module "websocket_api" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-apigateway-websocket-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-apigateway-websocket-aws.git?ref=v1.1.0"
 
   api_name   = "eg-prod-chat-ws"
   stage_name = "prod"
