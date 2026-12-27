@@ -1,6 +1,15 @@
 # Changelog
 
 
+<a name="v1.1.0"></a>
+## [v1.1.0](https://github.com/PlatformStackPulse/Terraform-module-base-template/compare/v1.0.1-fix-ci-docs-drift.8...v1.1.0) (2026-07-27)
+
+### Documentation
+
+- regenerate README (fix stale terraform-docs on main) ([#1](https://github.com/PlatformStackPulse/Terraform-module-base-template/issues/1)) ([4c907b7](https://github.com/PlatformStackPulse/Terraform-module-base-template/commit/4c907b70b04adc2264cca3442b5f7bf9ec31be6a))
+- **changelog:** update CHANGELOG.md [skip ci] ([64a9e1a](https://github.com/PlatformStackPulse/Terraform-module-base-template/commit/64a9e1a34f4a56e3dceebeca918a366a46641874))
+
+
 <a name="v1.0.1-fix-ci-docs-drift.8"></a>
 ## [v1.0.1-fix-ci-docs-drift.8](https://github.com/PlatformStackPulse/Terraform-module-base-template/compare/v1.0.0...v1.0.1-fix-ci-docs-drift.8) (2026-07-27)
 
